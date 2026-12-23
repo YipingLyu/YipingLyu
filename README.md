@@ -37,4 +37,4 @@ Methods: Logistic regression, LASSO, Random Forest, XGBoost and Leave-One-Countr
 ### 📫 Contact
 
 - GitHub: [My GitHub Profile](https://github.com/YOUR_USERNAME)
-- LinkedIn: [My LinkedIn profile]([)](https://www.linkedin.com/in/yipinglyu/zh/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BKbBv1XYCRfmkMhgDMnTFfw%3D%3D)
+- LinkedIn: [My LinkedIn profile](https://www.linkedin.com/in/yipinglyu)
